@@ -1,0 +1,381 @@
+{
+"date": "2026-12-15",
+"previous": "2026-12-13",
+"events": [
+{
+"id": 163731,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 165788,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 170290,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 183648,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 197115,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 207737,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 222410,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 224241,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 226816,
+"type": "added",
+"status": "E"
+},
+{
+"id": 228123,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 228374,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 236753,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 250439,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 253932,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 258284,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 260299,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 263021,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 302174,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 306303,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 313711,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 316920,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 322481,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 327025,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 330502,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 331259,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 333515,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 334264,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 346176,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 348993,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 349052,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 351518,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 352429,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 371484,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 371581,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 374775,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 376430,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 386894,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 387780,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 387883,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 394183,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 398431,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 416370,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 416430,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 422698,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 446722,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 450391,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 452508,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 457937,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 458333,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 460087,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 470358,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 470359,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 470531,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 470579,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 471668,
+"type": "added",
+"status": "E"
+},
+{
+"id": 472240,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 472742,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 476665,
+"type": "added",
+"status": "E"
+},
+{
+"id": 476666,
+"type": "added",
+"status": "E"
+},
+{
+"id": 476698,
+"type": "added",
+"status": "E"
+},
+{
+"id": 476699,
+"type": "added",
+"status": "E"
+},
+{
+"id": 330356,
+"type": "removed",
+"from": "T"
+},
+{
+"id": 375148,
+"type": "removed",
+"from": "T"
+},
+{
+"id": 476663,
+"type": "removed",
+"from": "E"
+}
+]
+}
