@@ -1,0 +1,980 @@
+{
+"date": "2026-12-30",
+"previous": "2026-12-29",
+"events": [
+{
+"id": 121708,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 145146,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 159082,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 166943,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 170290,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 175564,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 175596,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 181113,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 183342,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 187676,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 189950,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 198156,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 206854,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 220383,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 225176,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 228144,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 228246,
+"type": "added",
+"status": "E"
+},
+{
+"id": 228381,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 236753,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 240773,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 250439,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 250440,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 251178,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 252639,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 253483,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 254343,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 257904,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 260299,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 262241,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 296768,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 299557,
+"type": "added",
+"status": "E"
+},
+{
+"id": 300309,
+"type": "added",
+"status": "E"
+},
+{
+"id": 302441,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 302472,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 307461,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 311761,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 319980,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 320297,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 322611,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 323687,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 326211,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 326827,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 328021,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 331645,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 331759,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 332820,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 334121,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 334451,
+"type": "added",
+"status": "E"
+},
+{
+"id": 346022,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 347753,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 350434,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 352162,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 352163,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 352368,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 352374,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 352429,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 355261,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 357881,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 358421,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 360354,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 361214,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 371484,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 373089,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 374775,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 375457,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 375747,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 375887,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 376309,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 376442,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 383868,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 388217,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 390077,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 391462,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 396172,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 396961,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 396963,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 400388,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 416540,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 416818,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 416862,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 416869,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 416914,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 417830,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 417912,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 422105,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 422346,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 422457,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 434777,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 439504,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 439761,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 448012,
+"type": "status_change",
+"from": "P",
+"to": "E"
+},
+{
+"id": 448320,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 449494,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 449649,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 449844,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 450025,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 450089,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 451644,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 451814,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 451991,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 452168,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 457879,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 458251,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 460087,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 462641,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 465269,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 465426,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 465428,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 466112,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 469697,
+"type": "went_down",
+"from": "E",
+"to": "T"
+},
+{
+"id": 469860,
+"type": "status_change",
+"from": "P",
+"to": "E"
+},
+{
+"id": 472423,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 476906,
+"type": "came_back",
+"from": "T",
+"to": "E"
+},
+{
+"id": 477424,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477426,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477443,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477467,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477475,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477514,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477527,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477538,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477541,
+"type": "added",
+"status": "T"
+},
+{
+"id": 477543,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477544,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477546,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477607,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477609,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477610,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477613,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477614,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477634,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477656,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477659,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477660,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477663,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477713,
+"type": "added",
+"status": "T"
+},
+{
+"id": 477725,
+"type": "added",
+"status": "T"
+},
+{
+"id": 477755,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477848,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477849,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477857,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477884,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477916,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477919,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477931,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477934,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477940,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477941,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477948,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477951,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477952,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477955,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477965,
+"type": "added",
+"status": "E"
+},
+{
+"id": 477977,
+"type": "added",
+"status": "T"
+},
+{
+"id": 477978,
+"type": "added",
+"status": "T"
+},
+{
+"id": 478029,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478030,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478031,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478032,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478033,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478034,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478035,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478036,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478037,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478038,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478039,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478042,
+"type": "added",
+"status": "T"
+},
+{
+"id": 478043,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478046,
+"type": "added",
+"status": "E"
+},
+{
+"id": 478051,
+"type": "added",
+"status": "E"
+},
+{
+"id": 351598,
+"type": "removed",
+"from": "E"
+},
+{
+"id": 434977,
+"type": "removed",
+"from": "E"
+},
+{
+"id": 477332,
+"type": "removed",
+"from": "E"
+}
+]
+}
